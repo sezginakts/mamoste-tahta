@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111111">
+<meta name="robots" content="noindex">
+<title>Oyunlar</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<style>
+html,body{margin:0;min-height:100%;background:#111;color:#f2ead8;font-family:"Courier New",Courier,monospace}
+main{max-width:420px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 32px) 20px 32px;text-align:center}
+h1{font-size:40px;letter-spacing:4px;color:#f2b134;text-shadow:4px 4px 0 #b5412a,7px 7px 0 #000;margin:0 0 28px}
+a{display:block;margin:16px 0;padding:22px 16px;border:3px solid #000;border-radius:3px;box-shadow:5px 5px 0 #000;color:#f2ead8;text-decoration:none;font-weight:900;font-size:22px;letter-spacing:1px}
+a small{display:block;font-size:13px;font-weight:700;opacity:.85;margin-top:4px}
+a:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #000}
+.p{background:#b5412a}.l{background:#4e8f6a}
+#durum{font-size:13px;opacity:.7;margin-top:22px;line-height:1.5}
+</style>
+</head>
+<body>
+<main>
+  <h1>OYUNLAR</h1>
+  <a class="p" href="pinball/">PİNBALL<small>Sirk • Uzay • Karanlık masalar</small></a>
+  <a class="l" href="labirent/">TOPİK: LABİRENT AVI<small>Kaç, topla, canavara dönüş!</small></a>
+  <div id="durum">Hazırlanıyor…</div>
+</main>
+<script>
+const d = document.getElementById('durum');
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => {
+    d.textContent = '✓ Oyunlar telefona kaydedildi — artık internet olmadan da açılır. İpucu: tarayıcı menüsünden "Ana ekrana ekle".';
+  }).catch(() => { d.textContent = 'Çevrimdışı kayıt yapılamadı; oyunlar yine de internetle açılır.'; });
+} else d.textContent = 'Bu tarayıcı çevrimdışı kaydı desteklemiyor.';
+</script>
+</body>
+</html>
