@@ -318,16 +318,23 @@ function buildTable(key) {
   // sol üst köşe direği: köşeden dönen topu oyun alanına saptırır
   T.circles.push({ x: 56, y: 56, r: 8, e: .6, kick: 150, type: 'post', flash: 0 });
   // sağ üst mini bumper kümesi (temaya göre: jonglör topu / asteroit / balkabağı)
+  if (key === 'circus') {
+    // ATLIKARINCA: ortada göbek, etrafında dönen üç at
+    T.carousel = { x: 470, y: 150, R: 42 };
+    T.circles.push({ x: 470, y: 150, r: 11, e: .6, kick: 120, type: 'post', flash: 0, hidden: true });
+    [0, 1, 2].forEach(i => T.movers.push({ kind: 'horse', i, r: 13, e: .65, kick: 190, flash: 0, x: 0, y: 0, vx: 0, vy: 0,
+      fn: t => { const a = t * 1.25 + i * TAU / 3; return [470 + 42 * Math.cos(a), 150 + 42 * Math.sin(a)]; } }));
+  } else
   [[438, 126], [505, 112], [466, 186]].forEach(([x, y], i) => T.circles.push({ x, y, r: 15, e: .5, kick: cfg.bumperKick * .8, type: 'bumper', mini: true, idx: i, flash: 0, seed: Math.random() * 10 }));
-  // ÜST ARENA: dar, tek yönlü kapaktan girilen kafes. İçeride az yerçekimi + trambolin taban, süre bitince taban açılır.
+  // ÜST OYUN ALANI (kutu yok): üst kemer boydan boya açık bir yörünge. Top yukarı çıkınca
+  // bumper'lar, atlıkarınca, trapez ve şeritler arasında dolaşır. Top bu bölgeye girince
+  // altında bir süreliğine TRAMBOLİN açılır: az yerçekimiyle zıplayıp yukarıda macera yaşar.
   const AX0 = 160, AX1 = 392, AY = 152;
-  P([[AX0, 22], [AX0, AY]], { r: 4 }); P([[AX1, 22], [AX1, AY]], { r: 4 });
-  S(130, 160, AX0, AY, { r: 4 }); // cep çatısı ile arena duvarı arasındaki oyuğu kapatır
-  T.arenaFloor = [
-    S(198, AY, AX1, AY, { r: 4, type: 'arenafloor', e: .4, draw: false }),
-    S(AX0, AY, 198, AY, { r: 3, type: 'arenafloor', ow: [0, -1], e: .4, draw: false })
-  ];
-  T.arena = { x0: AX0, x1: AX1, y: AY, gate: [AX0, 198], name: { circus: 'GÖSTERİ KAFESİ', space: 'SIFIR YERÇEKİMİ', dark: 'RUH KAFESİ' }[key] };
+  S(130, 160, AX0, AY, { r: 4 }); // altın cep çatısı → trambolin ayağı
+  T.arenaFloor = [S(AX0, AY, AX1, AY, { r: 4, type: 'arenafloor', ow: [0, -1], e: .4, draw: false })];
+  T.arenaFloor[0].dead = true;
+  T.arena = { x0: AX0, x1: AX1, y: AY, name: { circus: 'TRAMBOLİN ŞOVU', space: 'SIFIR YERÇEKİMİ', dark: 'RUH GİRDABI' }[key] };
+  // üst bölgenin bumper'ları
   [[238, 50], [322, 50]].forEach(([x, y], i) => T.circles.push({ x, y, r: 12, e: .5, kick: cfg.bumperKick * .7, type: 'bumper', mini: true, idx: (i + 1) % 3, flash: 0, seed: i * 3 + 1 }));
   // pop bumper'lar
   [[232, 222], [336, 222], [284, 300]].forEach(([x, y], i) => T.circles.push({ x, y, r: 26, e: .5, kick: cfg.bumperKick, type: 'bumper', idx: i, flash: 0 }));
@@ -387,24 +394,24 @@ function buildTable(key) {
     // Solucan Deliği: top portala girer, uzay-zamanda kuyruklu yıldız gibi süzülür, başka portaldan çıkar
     const bez = (a, c, b, n = 40) => { const pts = []; for (let i = 0; i <= n; i++) { const t = i / n, u = 1 - t; pts.push([u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]]); } return pts; };
     T.pFull = mkPath(bez([478, 262], [250, 240], [Gx + 19, 690]));
-    T.pTop = mkPath(bez([478, 262], [430, 90], [280, 62]));
+    T.pTop = mkPath(bez([478, 262], [430, 90], [280, 82]));
     T.chimes = [T.pFull.pts[13], T.pFull.pts[27], T.pTop.pts[20]].map(([x, y]) => ({ x, y, flash: 0 }));
     T.passage = { kind: 'portal', name: 'SOLUCAN DELİĞİ', speed: 900, enter: 'SOLUCAN DELİĞİNE GİRDİ!' };
-    T.portals = [{ x: Gx + 19, y: 672, flash: 0 }, { x: 280, y: 62, flash: 0 }];
+    T.portals = [{ x: Gx + 19, y: 672, flash: 0 }, { x: 280, y: 82, flash: 0 }];
   } else if (key === 'circus') {
     // İnsan Güllesi: top havaya fırlatılır, ateş çemberlerinden geçip başka yere iner
     const bez = (a, c, b, n = 40) => { const pts = []; for (let i = 0; i <= n; i++) { const t = i / n, u = 1 - t; pts.push([u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]]); } return pts; };
     T.pFull = mkPath(bez([478, 262], [300, 380], [Gx + 19, 690]));
-    T.pTop = mkPath(bez([478, 262], [330, 60], [280, 58]));
+    T.pTop = mkPath(bez([478, 262], [330, 40], [280, 82]));
     T.chimes = [T.pFull.pts[14], T.pFull.pts[28], T.pTop.pts[12]].map(([x, y]) => ({ x, y, flash: 0 }));
     T.passage = { kind: 'cannon', name: 'İNSAN GÜLLESİ', speed: 820, enter: 'GÜLLE ATEŞLENDİ!' };
   } else {
     // Mahzen Kapısı: top masanın arkasına kaybolur, başka bir kapıdan çıkar
     T.pFull = mkPath([[478, 262], [478, 200], [300, 150], [Gx + 19, 690]]);
-    T.pTop = mkPath([[478, 262], [478, 200], [380, 120], [280, 56]]);
+    T.pTop = mkPath([[478, 262], [478, 200], [380, 120], [280, 82]]);
     T.chimes = [[478, 200], [300, 150], [380, 120]].map(([x, y]) => ({ x, y, flash: 0 }));
     T.passage = { kind: 'crypt', name: 'MAHZEN KAPISI', speed: 420, enter: 'MAHZEN KAPISI AÇILDI...' };
-    T.doors = [{ x: Gx + 19, y: 672, flash: 0 }, { x: 280, y: 72, flash: 0 }];
+    T.doors = [{ x: Gx + 19, y: 672, flash: 0 }, { x: 280, y: 82, flash: 0 }];
   }
 
   // sol üst hareketli tema öğesi
@@ -444,7 +451,8 @@ function collideSeg(b, s) {
     else if (s.type === 'shield') { if (imp > 120) hit('shield', s, b, imp); }
     else if (s.type === 'arenafloor' && G.arenaT > 0) {
       // trambolin taban
-      if (b.vy > -380) { b.vy = -rand(430, 560); b.vx += rand(-110, 110); }
+      if (b.vy > -380) { b.vy = -rand(450, 600); b.vx += rand(-190, 190); }
+      G.trampHit = 1; G.trampX = b.x;
       const now = performance.now(); if (now - (G.boingT || 0) > 160) { G.boingT = now; sfx.boing(); }
     }
     else if (imp > 450) hit('wall', s, b, imp);
@@ -491,7 +499,7 @@ function step(dt) {
   for (const b of G.balls) {
     if (b.tube) { tubeMove(b, dt); continue; }
     if (b.held) continue;
-    b.vy += (G.arenaT > 0 && inArena(b) ? g * .42 : g) * dt;
+    b.vy += (floaty(b) ? g * .42 : g) * dt;
     if (T.hole) holeForce(b, dt);
     if (b.held) continue;
     const sp = b.vx * b.vx + b.vy * b.vy; if (sp > MAXV * MAXV) { const k = MAXV / Math.sqrt(sp); b.vx *= k; b.vy *= k; }
@@ -519,17 +527,20 @@ function inArena(b) { const A = G.T.arena; return b.x > A.x0 && b.x < A.x1 && b.
 function arenaUpdate(dt) {
   const T = G.T, A = T.arena; if (!A || G.state !== 'play') return;
   const inside = G.balls.filter(b => !b.tube && !b.held && inArena(b));
+  G.arenaOpen = false;
   if (G.arenaT > 0) {
     G.arenaT -= dt;
-    if (G.arenaT <= 0) { G.arenaT = 0; G.arenaOpen = true; T.arenaFloor.forEach(f => f.dead = true); setMsg(A.name + ' AÇILDI', 1.5); sfx.arenaOpen(); }
-  } else if (G.arenaOpen) {
-    if (!G.balls.some(b => !b.tube && b.x > A.x0 - 12 && b.x < A.x1 + 12 && b.y < A.y + 24)) { G.arenaOpen = false; T.arenaFloor.forEach(f => f.dead = false); }
+    if (G.arenaT <= 0) { G.arenaT = 0; G.arenaCool = 12; T.arenaFloor.forEach(f => f.dead = true); setMsg(A.name + ' BİTTİ', 1.5); sfx.arenaOpen(); }
+  } else if (G.arenaCool > 0) {
+    G.arenaCool -= dt;
   } else if (inside.length) {
-    G.arenaT = T.cfg.arenaTime; G.arenaRuns = (G.arenaRuns || 0) + 1;
-    const v = addScore(15000 * G.arenaRuns, CX, A.y + 30); setMsg(A.name + '! 2x PUAN', 2.5); sfx.arenaIn(); G.shake = 6;
+    G.arenaT = T.cfg.arenaTime; G.arenaRuns = (G.arenaRuns || 0) + 1; T.arenaFloor.forEach(f => f.dead = false);
+    addScore(5000 * G.arenaRuns, CX, A.y + 30); setMsg(A.name + '! 2x PUAN', 2.5); sfx.arenaIn(); G.shake = 6;
     sparks(inside[0].x, inside[0].y, T.pal.on, 30, 380);
   }
 }
+// trambolin açıkken tüm üst bölge hafif yerçekimli: top yukarıda süzülüp dolaşır
+function floaty(b) { return G.arenaT > 0 && b.y < G.T.arena.y + 10; }
 function tubeMove(b, dt) {
   const tb = b.tube, P = tb.p; tb.d += G.T.passage.speed * dt; tb.z = Math.sin(Math.PI * clamp(tb.d / P.len, 0, 1));
   if (tb.d >= P.len) { exitTube(b); return; }
@@ -702,6 +713,14 @@ function hit(type, o, b, imp) {
     }
     case 'mover': {
       if (o.kind === 'guard') { o.flash = 1; Snd.tone(500, .05, 'square', .05, 300); break; }
+      if (o.kind === 'horse') {
+        o.flash = 1; G.horseHits = (G.horseHits || 0) + 1; G.bonus += 40;
+        addScore(750, o.x, o.y - 24); sparks(o.x, o.y, ['#ff4d6d', '#ffd23f', '#4dabf7'][o.i], 12, 240);
+        Snd.tone([784, 988, 1175][o.i], .1, 'triangle', .09); Snd.tone([1568, 1976, 2349][o.i], .08, 'sine', .04, null, .05);
+        if (G.horseHits % 6 === 0) { addScore(15000, T.carousel.x, T.carousel.y + 40); setMsg('ATLIKARINCA TURU! +15.000', 2); sfx.light(); }
+        else setMsg('ATLIKARINCA ' + (G.horseHits % 6) + '/6', .9);
+        break;
+      }
       if (o.kind === 'trapeze' || o.kind === 'asteroid' || o.kind === 'bat') {
         o.flash = 1; G.topHits = (G.topHits || 0) + 1; G.bonus += 50;
         const nm = { trapeze: 'TRAPEZ', asteroid: 'ASTEROİT', bat: 'YARASA' }[o.kind];
@@ -840,6 +859,49 @@ function nudge() {
   else if (G.tilt > 2.6) { setMsg('DİKKAT! TILT UYARISI', 1.5); sfx.warn(); }
 }
 
+// TRAPEZDEKİ MAYMUN: ara sıra muz fırlatır; muza çarpan top puan toplar
+function monkeyUpdate(dt) {
+  const T = G.T; if (T.key !== 'circus') return;
+  const tr = T.movers.find(m => m.kind === 'trapeze'); if (!tr) return;
+  const M = G.monkey || (G.monkey = { t: rand(4, 7), throwT: 0, caught: 0 });
+  G.bananas = G.bananas || [];
+  if (M.throwT > 0) M.throwT -= dt;
+  M.t -= dt;
+  if (M.t <= 0 && !G.eob && G.balls.some(b => b.launched)) {
+    M.t = rand(5, 9); M.throwT = .4;
+    G.bananas.push({ x: tr.x + 6, y: tr.y + 20, vx: rand(150, 300), vy: rand(-230, -60), rot: 0, spin: rand(6, 11), age: 0 });
+    Snd.tone(700, .09, 'square', .05, 1100); Snd.tone(900, .1, 'square', .05, 1400, .12); // "uu-aa!"
+  }
+  for (let i = G.bananas.length - 1; i >= 0; i--) {
+    const n = G.bananas[i];
+    n.age += dt; n.vy += 380 * dt; n.x += n.vx * dt; n.y += n.vy * dt; n.rot += n.spin * dt;
+    if (n.y > 760 || n.x > 535 || n.x < 30 || n.age > 5) { G.bananas.splice(i, 1); continue; }
+    const b = G.balls.find(b => !b.held && !b.tube && (b.x - n.x) ** 2 + (b.y - n.y) ** 2 < (b.r + 13) ** 2);
+    if (b) {
+      G.bananas.splice(i, 1); M.caught++; G.bonus += 100;
+      addScore(2500, n.x, n.y - 20); sparks(n.x, n.y, '#ffe135', 22, 320); G.shake = Math.max(G.shake, 3);
+      [1046, 1318, 1568].forEach((f, k) => Snd.tone(f, .1, 'triangle', .09, null, k * .05));
+      if (M.caught % 5 === 0) { addScore(25000, n.x, n.y + 20); setMsg('MUZ USTASI! +25.000', 2.2); sfx.jackpot(); }
+      else setMsg('MUZ! ' + (M.caught % 5) + '/5', 1);
+    }
+  }
+}
+function drawBananas() {
+  if (!G.bananas) return;
+  for (const n of G.bananas) {
+    ctx.save(); ctx.translate(n.x, n.y); ctx.rotate(n.rot);
+    ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.beginPath(); ctx.ellipse(4, 7, 14, 5, 0, 0, TAU); ctx.fill();
+    // hilal şeklinde sarı muz
+    ctx.beginPath(); ctx.arc(0, -10, 18, .35 * Math.PI, .65 * Math.PI + .5, false); ctx.arc(0, -16, 18, .65 * Math.PI + .45, .3 * Math.PI, true); ctx.closePath();
+    ctx.fillStyle = '#ffe135'; ctx.fill(); ctx.strokeStyle = '#b8860b'; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.arc(0, -10, 15, .45 * Math.PI, .7 * Math.PI); ctx.arc(0, -12, 15, .7 * Math.PI, .45 * Math.PI, true); ctx.fill();
+    // uçlar (kahverengi sap)
+    ctx.fillStyle = '#5a3a10';
+    const e1 = [18 * Math.cos(.35 * Math.PI), -10 + 18 * Math.sin(.35 * Math.PI)], e2 = [18 * Math.cos(.65 * Math.PI + .5), -10 + 18 * Math.sin(.65 * Math.PI + .5)];
+    ctx.beginPath(); ctx.arc(e1[0], e1[1] - 2, 2.5, 0, TAU); ctx.arc(e2[0] + 1, e2[1] - 3, 2.2, 0, TAU); ctx.fill();
+    ctx.restore();
+  }
+}
 function update(dt) {
   const T = G.T;
   G.flashT += dt;
@@ -867,6 +929,7 @@ function update(dt) {
   if (T.doors) for (const d of T.doors) if (d.flash > 0) d.flash = Math.max(0, d.flash - dt * 1.2);
   if (T.portals) for (const d of T.portals) if (d.flash > 0) d.flash = Math.max(0, d.flash - dt * 1.2);
   arenaUpdate(dt);
+  monkeyUpdate(dt);
   if (G.ballSaveT > 0 && !G.eob) G.ballSaveT = Math.max(0, G.ballSaveT - dt);
   if (G.rollDone > 0) { G.rollDone -= dt; if (G.rollDone <= 0) T.rolls.forEach(r => r.lit = false); }
   if (G.dropReset > 0) { G.dropReset -= dt; if (G.dropReset <= 0) { T.drops.forEach(d => { d.down = false; d.seg.dead = false; }); Snd.tone(300, .15, 'square', .06, 600); } }
@@ -1035,9 +1098,14 @@ function renderStatic() {
   ART[T.key](x, T);
   // arena zemini (statik)
   { const A = T.arena, tint = { circus: 'rgba(255,200,80,', space: 'rgba(120,80,255,', dark: 'rgba(160,0,0,' }[T.key];
-    const g2 = x.createLinearGradient(0, 22, 0, A.y); g2.addColorStop(0, tint + '.05)'); g2.addColorStop(1, tint + '.28)');
-    x.fillStyle = g2; x.fillRect(A.x0, 22, A.x1 - A.x0, A.y - 22);
-    x.save(); x.font = 'bold 11px sans-serif'; x.textAlign = 'center'; x.fillStyle = tint + '.75)'; x.fillText(A.name, (A.x0 + A.x1) / 2, A.y - 8); x.restore(); }
+    // üst bölge: yumuşak spot ışığı + yörünge okları (top kemer boyunca dolaşır)
+    const g2 = x.createRadialGradient(CX, 70, 10, CX, 70, 200); g2.addColorStop(0, tint + '.22)'); g2.addColorStop(1, tint + '0)');
+    x.fillStyle = g2; x.fillRect(60, 22, 460, 150);
+    x.save(); x.fillStyle = tint + '.5)';
+    const arrow = (px, py, ang) => { x.save(); x.translate(px, py); x.rotate(ang); x.beginPath(); x.moveTo(7, 0); x.lineTo(-5, -6); x.lineTo(-2, 0); x.lineTo(-5, 6); x.closePath(); x.fill(); x.restore(); };
+    [180, 220, 360, 400].forEach(px => arrow(px, 34, Math.PI));
+    x.font = 'bold 11px sans-serif'; x.textAlign = 'center'; x.fillStyle = tint + '.7)'; x.fillText(A.name, CX, A.y + 36);
+    x.restore(); }
   // fırlatma kanalı
   g = x.createLinearGradient(545, 0, 580, 0); g.addColorStop(0, 'rgba(0,0,0,.55)'); g.addColorStop(.5, 'rgba(0,0,0,.25)'); g.addColorStop(1, 'rgba(0,0,0,.55)');
   x.fillStyle = g; x.fillRect(545, 260, 35, 760);
@@ -1418,25 +1486,30 @@ function drawPassageOver() { if (G.T.passage.kind === 'tube') drawTubeGlass(); }
 function drawArena() {
   const T = G.T, A = T.arena, t = G.flashT, pal = T.pal;
   ctx.save(); ctx.lineCap = 'round';
+  G.trampHit = Math.max(0, (G.trampHit || 0) - 1 / 30);
   if (G.arenaT > 0) {
-    // aktif: parlayan kenar + geri sayım
-    ctx.strokeStyle = pal.on; ctx.globalAlpha = .45 + .35 * Math.sin(t * 10); ctx.lineWidth = 3; ctx.shadowColor = pal.on; ctx.shadowBlur = 14;
-    ctx.strokeRect(A.x0 + 4, 24, A.x1 - A.x0 - 8, A.y - 26); ctx.globalAlpha = 1; ctx.shadowBlur = 0;
+    // TRAMBOLİN: iki ayak, yaylar ve topun bastığı yerde esneyen kumaş
+    const k = Math.min(1, (T.cfg.arenaTime - G.arenaT) * 4), sag = (G.trampHit || 0) * 10, hx = G.trampX || CX;
+    ctx.globalAlpha = k;
+    ctx.fillStyle = pal.railDark; ctx.fillRect(A.x0 - 4, A.y - 6, 8, 22); ctx.fillRect(A.x1 - 4, A.y - 6, 8, 22);
+    const fabY = x2 => A.y + sag * Math.max(0, 1 - Math.abs(x2 - hx) / 70);
+    // yaylar
+    ctx.strokeStyle = '#ccc'; ctx.lineWidth = 1.5;
+    for (let sx = A.x0 + 10; sx < A.x1 - 6; sx += 16) { ctx.beginPath(); ctx.moveTo(sx, A.y - 7); for (let z = 1; z <= 4; z++) ctx.lineTo(sx + (z % 2 ? 4 : -4), A.y - 7 + z * 2.5); ctx.stroke(); }
+    // kumaş (kırmızı-beyaz şeritli)
+    ctx.lineWidth = 6;
+    for (let i = 0; i < 24; i++) {
+      const xa = A.x0 + 6 + (A.x1 - A.x0 - 12) * i / 24, xb = A.x0 + 6 + (A.x1 - A.x0 - 12) * (i + 1) / 24;
+      ctx.strokeStyle = T.key === 'circus' ? (i % 2 ? '#fff3d6' : '#d62839') : T.key === 'space' ? (i % 2 ? '#7b5cff' : '#3cf0ff') : (i % 2 ? '#3a0000' : '#a01010');
+      ctx.beginPath(); ctx.moveTo(xa, fabY(xa)); ctx.lineTo(xb, fabY(xb)); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    // geri sayım
     ctx.font = '900 15px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 4; ctx.strokeStyle = '#000';
-    const txt = '2x  ' + Math.ceil(G.arenaT); ctx.textAlign = 'left'; ctx.strokeText(txt, A.x0 + 10, 38); ctx.fillStyle = G.arenaT < 2 && Math.floor(t * 8) % 2 ? '#fff' : pal.on; ctx.fillText(txt, A.x0 + 10, 38);
-  }
-  if (!G.arenaOpen) {
-    // taban (trambolin) ve tek yönlü giriş kapağı
-    ctx.strokeStyle = pal.railDark; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(198, A.y); ctx.lineTo(A.x1, A.y); ctx.stroke();
-    ctx.strokeStyle = G.arenaT > 0 ? pal.on : pal.rail; ctx.lineWidth = 5; ctx.setLineDash(G.arenaT > 0 ? [10, 6] : []); ctx.lineDashOffset = -t * 40; ctx.stroke(); ctx.setLineDash([]);
-    ctx.strokeStyle = pal.on; ctx.globalAlpha = .55 + .45 * Math.sin(t * 6); ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(A.x0 + 2, A.y); ctx.lineTo(196, A.y); ctx.stroke(); ctx.globalAlpha = 1;
-  } else {
-    ctx.strokeStyle = 'rgba(255,255,255,.25)'; ctx.setLineDash([3, 6]); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(A.x0, A.y); ctx.lineTo(A.x1, A.y); ctx.stroke(); ctx.setLineDash([]);
-  }
-  // giriş oku (yanıp söner)
-  if (G.arenaT <= 0 && !G.arenaOpen && Math.floor(t * 3) % 2) {
-    ctx.fillStyle = pal.on; ctx.beginPath(); ctx.moveTo(179, A.y + 12); ctx.lineTo(188, A.y + 26); ctx.lineTo(170, A.y + 26); ctx.closePath(); ctx.fill();
+    const txt = '2x  ' + Math.ceil(G.arenaT); ctx.strokeText(txt, CX, A.y + 18); ctx.fillStyle = G.arenaT < 2 && Math.floor(t * 8) % 2 ? '#fff' : pal.on; ctx.fillText(txt, CX, A.y + 18);
+  } else if (!(G.arenaCool > 0)) {
+    // hazır: yukarı çıkan topu bekleyen ışıklı noktalar
+    for (let i = 0; i < 9; i++) { const px = A.x0 + 14 + i * (A.x1 - A.x0 - 28) / 8; ctx.fillStyle = Math.floor(t * 6 - i) % 3 === 0 ? pal.on : 'rgba(255,255,255,.18)'; ctx.beginPath(); ctx.arc(px, A.y, 2.5, 0, TAU); ctx.fill(); }
   }
   ctx.restore();
 }
@@ -1521,8 +1594,37 @@ function drawMover(m, pal) {
     ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(-16, 6, 34, 7);
     const g = ctx.createLinearGradient(0, -5, 0, 5); g.addColorStop(0, m.flash ? '#fff' : '#ffe08a'); g.addColorStop(1, '#b8860b');
     ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(-18, -5, 36, 10, 5); ctx.fill(); ctx.strokeStyle = '#e63946'; ctx.lineWidth = 2; ctx.stroke();
+    // bara asılı maymun
+    const thr = G.monkey && G.monkey.throwT > 0 ? G.monkey.throwT / .4 : 0;
+    ctx.save(); ctx.translate(0, 0);
+    ctx.strokeStyle = '#6b3e1f'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(-6, 0); ctx.lineTo(-5, 10); ctx.moveTo(6, 0); ctx.lineTo(thr ? 18 : 5, thr ? -2 : 10); ctx.stroke();
+    ctx.font = '34px "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.translate(0, 24); ctx.rotate(Math.sin(G.time * 3.2) * .15); ctx.fillText('🐒', 0, 0);
+    ctx.restore();
     ctx.restore();
     ctx.fillStyle = '#6b4a0c'; ctx.fillRect(px - 20, py - 4, 40, 6);
+  } else if (m.kind === 'horse') {
+    const C = G.T.carousel;
+    if (m.i === 0) {
+      // dönen platform (çizgili tente) + göbek direği
+      ctx.save(); ctx.translate(C.x, C.y);
+      ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.beginPath(); ctx.arc(5, 7, C.R + 12, 0, TAU); ctx.fill();
+      for (let k = 0; k < 12; k++) { ctx.fillStyle = k % 2 ? '#fff3d6' : '#d62839'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, C.R + 10, k * TAU / 12 + t * 1.25, (k + 1) * TAU / 12 + t * 1.25); ctx.closePath(); ctx.fill(); }
+      ctx.strokeStyle = '#ffd23f'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, C.R + 10, 0, TAU); ctx.stroke();
+      for (let k = 0; k < 12; k++) { const a = k * TAU / 12 + t * 1.25; ctx.fillStyle = Math.floor(G.flashT * 6 + k) % 2 ? '#fff6a0' : '#b8860b'; ctx.beginPath(); ctx.arc(Math.cos(a) * (C.R + 10), Math.sin(a) * (C.R + 10), 2.5, 0, TAU); ctx.fill(); }
+      ctx.fillStyle = '#b8860b'; ctx.beginPath(); ctx.arc(0, 0, 12, 0, TAU); ctx.fill(); ctx.strokeStyle = '#ffe08a'; ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = '#ffd23f'; star5(ctx, 0, 0, 8, 3.5); ctx.fill();
+      ctx.restore();
+    }
+    // at (direkli kabin)
+    const col = ['#ff4d6d', '#ffd23f', '#4dabf7'][m.i], bob = Math.sin(t * 5 + m.i * 2) * 2;
+    ctx.save(); ctx.translate(m.x, m.y + bob);
+    ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.beginPath(); ctx.arc(3, 5, m.r + 1, 0, TAU); ctx.fill();
+    ctx.fillStyle = m.flash ? '#fff' : col; ctx.beginPath(); ctx.arc(0, 0, m.r, 0, TAU); ctx.fill();
+    ctx.strokeStyle = '#ffe08a'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.font = '18px "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🐴', 0, 1);
+    ctx.restore();
   } else if (m.kind === 'asteroid') {
     ctx.save(); ctx.translate(m.x, m.y); ctx.rotate(t * 1.5);
     ctx.fillStyle = 'rgba(255,120,40,.35)'; ctx.beginPath(); ctx.ellipse(-m.r - 8, 0, 12, 5, 0, 0, TAU); ctx.fill();
@@ -1670,6 +1772,7 @@ function drawDynamic() {
   }
   // bumper'lar & diğer daireler
   for (const c of T.circles) {
+    if (c.hidden) continue;
     if (c.mini) drawMini(c, pal);
     else if (c.type === 'bumper') drawBumper(c, pal);
     else if (c.type === 'lanepost') {
@@ -1681,6 +1784,7 @@ function drawDynamic() {
     else { ctx.fillStyle = pal.railDark; ctx.beginPath(); ctx.arc(c.x, c.y, c.r + 2, 0, TAU); ctx.fill(); ctx.fillStyle = pal.rubber; ctx.beginPath(); ctx.arc(c.x, c.y, c.r, 0, TAU); ctx.fill(); }
   }
   for (const m of T.movers) drawMover(m, pal);
+  drawBananas();
   // fırlatıcı
   const py = PLY + G.pull * 34;
   ctx.strokeStyle = '#999'; ctx.lineWidth = 2; ctx.beginPath();
