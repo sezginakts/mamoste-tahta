@@ -1,0 +1,1682 @@
+{
+  "surum": 4,
+  "guncelleme": "2026-12-02",
+  "evraklar": [
+    {
+      "id": "egitim-takvimi",
+      "kategori": "takvim",
+      "ad": "Eğitim-öğretim yılı çalışma takvimi",
+      "kisa": "Çalışma Takvimi",
+      "donem": "Dönem, tatil, mesleki çalışma, toplantı ve belirli günler",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/egitim-takvimi.docx",
+      "tarih": "2026-12-02",
+      "iz": "5d4d3daf67fb",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "okul",
+        "takvim",
+        "takvim_kaynagi",
+        "takvim_notu"
+      ],
+      "ister": [],
+      "surum": 4
+    },
+    {
+      "id": "zumre-yil-basi",
+      "gun": "@zumre_1",
+      "kategori": "zumre",
+      "ad": "Zümre öğretmenler kurulu tutanağı — yıl başı",
+      "donem": "Eylül · eğitim-öğretim yılı başı",
+      "brans": null,
+      "dosya": "v4/zumre-yil-basi.docx",
+      "tarih": "2026-12-02",
+      "iz": "b3f03b60070e",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "okul",
+        "tarih",
+        "toplanti_saati",
+        "zumre",
+        "zumre_baskani",
+        "zumre_baskani_unvan"
+      ],
+      "ister": [],
+      "surum": 4
+    },
+    {
+      "id": "zumre-2-donem-basi",
+      "gun": "@zumre_2",
+      "kategori": "zumre",
+      "ad": "Zümre öğretmenler kurulu tutanağı — 2. dönem başı",
+      "donem": "Şubat · ikinci dönem başı",
+      "brans": null,
+      "dosya": "v4/zumre-2-donem-basi.docx",
+      "tarih": "2026-12-02",
+      "iz": "cccfd610a851",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "okul",
+        "tarih",
+        "toplanti_saati",
+        "zumre",
+        "zumre_baskani",
+        "zumre_baskani_unvan"
+      ],
+      "ister": [],
+      "surum": 4
+    },
+    {
+      "id": "zumre-yil-sonu",
+      "gun": "@zumre_3",
+      "kategori": "zumre",
+      "ad": "Zümre öğretmenler kurulu tutanağı — yıl sonu",
+      "donem": "Haziran · eğitim-öğretim yılı sonu",
+      "brans": null,
+      "dosya": "v4/zumre-yil-sonu.docx",
+      "tarih": "2026-12-02",
+      "iz": "62a6bbf5baf1",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "okul",
+        "tarih",
+        "toplanti_saati",
+        "zumre",
+        "zumre_baskani",
+        "zumre_baskani_unvan"
+      ],
+      "ister": [],
+      "surum": 4
+    },
+    {
+      "id": "ilce-zumre-yil-basi",
+      "kategori": "zumre",
+      "ad": "İlçe zümre öğretmenler kurulu tutanağı — yıl başı",
+      "donem": "Eylül · okul zümrelerinden sonra",
+      "gun": "@ilce_zumre_1",
+      "brans": null,
+      "dosya": "v4/ilce-zumre-yil-basi.docx",
+      "tarih": "2026-12-02",
+      "iz": "4ff9627d4f5e",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "okul",
+        "tarih",
+        "zumre_baskani"
+      ],
+      "ister": [],
+      "surum": 4
+    },
+    {
+      "id": "ilce-zumre-yil-sonu",
+      "kategori": "zumre",
+      "ad": "İlçe zümre öğretmenler kurulu tutanağı — yıl sonu",
+      "donem": "Haziran · yıl sonu mesleki çalışma",
+      "gun": "@ilce_zumre_3",
+      "brans": null,
+      "dosya": "v4/ilce-zumre-yil-sonu.docx",
+      "tarih": "2026-12-02",
+      "iz": "5b6e17511589",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "okul",
+        "tarih",
+        "zumre_baskani"
+      ],
+      "ister": [],
+      "surum": 4
+    },
+    {
+      "id": "sok-donem-basi",
+      "gun": [
+        "09-25",
+        "02-12"
+      ],
+      "kategori": "sok",
+      "ad": "Şube öğretmenler kurulu (ŞÖK) tutanağı — dönem başı",
+      "donem": "Dönem başı",
+      "brans": null,
+      "dosya": "v4/sok-donem-basi.docx",
+      "tarih": "2026-12-02",
+      "iz": "8553e7b9cf12",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "ogrenci_sayisi",
+        "okul",
+        "sinif",
+        "tarih",
+        "toplanti_saati"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "sok-donem-sonu",
+      "gun": [
+        "@donem1_sonu-5",
+        "@ders_sonu-5"
+      ],
+      "kategori": "sok",
+      "ad": "Şube öğretmenler kurulu (ŞÖK) tutanağı — dönem sonu",
+      "donem": "Dönem sonu (teşekkür-takdir)",
+      "brans": null,
+      "dosya": "v4/sok-donem-sonu.docx",
+      "tarih": "2026-12-02",
+      "iz": "fd804e11c6ff",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "ogrenci_sayisi",
+        "okul",
+        "sinif",
+        "tarih",
+        "toplanti_saati"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "yillik-plan",
+      "kategori": "sok",
+      "ad": "Yıllık plan",
+      "donem": "Ders yılı başı",
+      "gun": "@ders_basi",
+      "brans": null,
+      "dosya": "v4/yillik-plan.docx",
+      "tarih": "2026-12-02",
+      "iz": "156f1ec80523",
+      "etiketler": [
+        "brans",
+        "duzey",
+        "egitim_yili",
+        "haftalar",
+        "ilce",
+        "mudur",
+        "ogretmen",
+        "okul",
+        "plan_kaynagi",
+        "tarih"
+      ],
+      "ister": [
+        "duzey"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "sinav-analiz-formu",
+      "kategori": "sinav",
+      "ad": "Sınav analiz formu",
+      "donem": "Her sınavdan sonra",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/sinav-analiz-formu.docx",
+      "tarih": "2026-12-02",
+      "iz": "8c7bbb4dd050",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur_yrd",
+        "ogrenci_sayisi",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "sinav-kagidi-teslim",
+      "kategori": "sinav",
+      "ad": "Sınav kâğıdı teslim tutanağı",
+      "donem": "Sınav sonrası",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/sinav-kagidi-teslim.docx",
+      "tarih": "2026-12-02",
+      "iz": "f8628f1e0ff6",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "mudur_yrd",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "not-cizelgesi",
+      "kategori": "sinav",
+      "ad": "Yazılı ve uygulamalı not çizelgesi",
+      "donem": "Her dönem",
+      "gun": [
+        "@donem1_sonu-5",
+        "@ders_sonu-5"
+      ],
+      "brans": null,
+      "dosya": "v4/not-cizelgesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "8c97c7a56ed3",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur_yrd",
+        "ogretmen",
+        "okul",
+        "sinif"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "gozlem-formu",
+      "kategori": "olcme",
+      "ad": "Gözlem formu",
+      "donem": "Süreç değerlendirme",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/gozlem-formu.docx",
+      "tarih": "2026-12-02",
+      "iz": "5790dcaef352",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "ogrenciler",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kontrol-listesi",
+      "kategori": "olcme",
+      "ad": "Kontrol listesi",
+      "donem": "Süreç değerlendirme",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/kontrol-listesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "56dc14a71002",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "ogrenciler",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "dereceli-puanlama",
+      "kategori": "olcme",
+      "ad": "Dereceli puanlama anahtarı (rubrik)",
+      "donem": "Performans değerlendirme",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/dereceli-puanlama.docx",
+      "tarih": "2026-12-02",
+      "iz": "dc52fc07d010",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "oz-degerlendirme",
+      "kategori": "olcme",
+      "ad": "Öz değerlendirme formu",
+      "donem": "Süreç değerlendirme",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/oz-degerlendirme.docx",
+      "tarih": "2026-12-02",
+      "iz": "1d23044b6ef9",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "ogrenci_sayfalari",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "akran-degerlendirme",
+      "kategori": "olcme",
+      "ad": "Akran değerlendirme formu",
+      "donem": "Grup çalışmaları",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/akran-degerlendirme.docx",
+      "tarih": "2026-12-02",
+      "iz": "b51d4a043255",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "urun-dosyasi",
+      "kategori": "olcme",
+      "ad": "Ürün dosyası (portfolyo) takip formu",
+      "donem": "Dönem boyunca",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/urun-dosyasi.docx",
+      "tarih": "2026-12-02",
+      "iz": "d4e28123edcd",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "ogrenciler",
+        "ogretmen",
+        "okul",
+        "sinif"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "performans-gorevi",
+      "kategori": "olcme",
+      "ad": "Performans görevi yönergesi",
+      "donem": "Performans görevi",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/performans-gorevi.docx",
+      "tarih": "2026-12-02",
+      "iz": "e8cfa114f079",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "ogretmen",
+        "okul",
+        "sinif"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "proje-odevi",
+      "kategori": "olcme",
+      "ad": "Proje ödevi yönergesi ve dağıtım listesi",
+      "donem": "Proje ödevi",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/proje-odevi.docx",
+      "tarih": "2026-12-02",
+      "iz": "94436f34a198",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "ilce",
+        "ogrenciler",
+        "ogretmen",
+        "okul",
+        "sinif"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-yillik-plan",
+      "kategori": "kulup",
+      "ad": "Kulüp yıllık çalışma planı (EK-7/b)",
+      "kisa": "Yıllık Çalışma Planı",
+      "donem": "Eylül sonu · müdür onayına sunulur",
+      "gun": "10-02",
+      "brans": null,
+      "dosya": "v4/kulup-yillik-plan.docx",
+      "tarih": "2026-12-02",
+      "iz": "412cb9e5dc38",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_amac",
+        "kulup_baskani",
+        "kulup_danisman",
+        "kulup_plan",
+        "mudur",
+        "mudur_yrd",
+        "okul",
+        "tarih"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-uye-listesi",
+      "kategori": "kulup",
+      "ad": "Kulübe katılan öğrenci listesi",
+      "kisa": "Öğrenci Listesi",
+      "donem": "Eylül · sosyal etkinlikler kuruluna verilir",
+      "gun": "09-25",
+      "brans": null,
+      "dosya": "v4/kulup-uye-listesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "01c19867ed3f",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur_yrd",
+        "okul",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-ilk-toplanti",
+      "kategori": "kulup",
+      "ad": "Kulüp sene başı toplantı tutanağı",
+      "kisa": "Sene Başı Toplantısı",
+      "donem": "Eylül · ilk toplantı",
+      "gun": "09-25",
+      "brans": null,
+      "dosya": "v4/kulup-ilk-toplanti.docx",
+      "tarih": "2026-12-02",
+      "iz": "bb01ce2fe43c",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_amac",
+        "kulup_baskani",
+        "kulup_danisman",
+        "kulup_toplum",
+        "mudur",
+        "okul",
+        "tarih",
+        "toplanti_saati",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-2-donem-basi",
+      "kategori": "kulup",
+      "ad": "Kulüp ikinci dönem başı toplantı tutanağı",
+      "kisa": "İkinci Dönem Başı Toplantısı",
+      "donem": "Şubat · ikinci dönemin ilk haftası",
+      "gun": "@donem2_basi+4",
+      "brans": null,
+      "dosya": "v4/kulup-2-donem-basi.docx",
+      "tarih": "2026-12-02",
+      "iz": "0f7fa485edb3",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "kulup_donem2",
+        "mudur",
+        "okul",
+        "tarih",
+        "toplanti_saati",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-sene-sonu-toplanti",
+      "kategori": "kulup",
+      "ad": "Kulüp sene sonu toplantı tutanağı",
+      "kisa": "Sene Sonu Toplantısı",
+      "donem": "Haziran · sene sonu toplantısı",
+      "gun": "@ders_sonu-10",
+      "brans": null,
+      "dosya": "v4/kulup-sene-sonu-toplanti.docx",
+      "tarih": "2026-12-02",
+      "iz": "0027690d7baf",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "toplanti_saati",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-toplanti-tutanagi",
+      "kategori": "kulup",
+      "ad": "Kulüp toplantı tutanağı (boş)",
+      "kisa": "Toplantı Tutanağı",
+      "donem": "Her kulüp toplantısında",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/kulup-toplanti-tutanagi.docx",
+      "tarih": "2026-12-02",
+      "iz": "6ad5f0346657",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "toplanti_saati",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-1-donem-rapor",
+      "kategori": "kulup",
+      "ad": "Kulüp birinci dönem sonu raporu",
+      "kisa": "Birinci Dönem Sonu Raporu",
+      "donem": "Ocak · birinci dönemin son haftası",
+      "gun": "@donem1_sonu-2",
+      "brans": null,
+      "dosya": "v4/kulup-1-donem-rapor.docx",
+      "tarih": "2026-12-02",
+      "iz": "ba437db15979",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "kulup_donem1",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-yil-sonu-rapor",
+      "kategori": "kulup",
+      "ad": "Kulüp yıl sonu faaliyet raporu",
+      "kisa": "Yıl Sonu Raporu",
+      "donem": "Haziran · ders yılının son haftaları",
+      "gun": "@ders_sonu-5",
+      "brans": null,
+      "dosya": "v4/kulup-yil-sonu-rapor.docx",
+      "tarih": "2026-12-02",
+      "iz": "b00071f1a7d8",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "kulup_yil",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-toplum-hizmeti-plan",
+      "kategori": "kulup",
+      "ad": "Toplum hizmeti çalışma planı",
+      "kisa": "Toplum Hizmeti Planı",
+      "donem": "Çalışmadan önce · sosyal etkinlikler kuruluna sunulur",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/kulup-toplum-hizmeti-plan.docx",
+      "tarih": "2026-12-02",
+      "iz": "d416af71d43c",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "kulup_toplum",
+        "mudur",
+        "okul",
+        "tarih",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-toplum-hizmeti-rapor",
+      "kategori": "kulup",
+      "ad": "Toplum hizmeti çalışma raporu",
+      "kisa": "Toplum Hizmeti Raporu",
+      "donem": "Çalışmadan sonra · e-Okul’a işlenir",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/kulup-toplum-hizmeti-rapor.docx",
+      "tarih": "2026-12-02",
+      "iz": "148ad4df5fbd",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-veli-izin",
+      "kategori": "kulup",
+      "ad": "Kulüp veli izin belgesi (EK-5)",
+      "kisa": "Veli İzin Belgesi",
+      "donem": "Gezi / okul dışı etkinlik / toplum hizmetinden önce",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/kulup-veli-izin.docx",
+      "tarih": "2026-12-02",
+      "iz": "2ccbed8d387f",
+      "etiketler": [
+        "kulup",
+        "okul",
+        "sonraki",
+        "uye_sayfalari"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-katilim-belgesi",
+      "kategori": "kulup",
+      "ad": "Sosyal etkinlik katılım belgesi (EK-1)",
+      "kisa": "Katılım Belgesi",
+      "donem": "Haziran · ders yılı sonu",
+      "gun": "@ders_sonu-5",
+      "brans": null,
+      "dosya": "v4/kulup-katilim-belgesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "83483ff1bc87",
+      "etiketler": [
+        "egitim_yili",
+        "kulup",
+        "mudur",
+        "okul",
+        "sonraki",
+        "tarih",
+        "uye_sayfalari"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-basari-belgesi",
+      "kategori": "kulup",
+      "ad": "Sosyal etkinlik başarı belgesi (EK-2)",
+      "kisa": "Başarı Belgesi",
+      "donem": "Haziran · sosyal etkinlikler kurulunun belirlediği öğrencilere",
+      "gun": "@ders_sonu-5",
+      "brans": null,
+      "dosya": "v4/kulup-basari-belgesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "c1fac8c6beb8",
+      "etiketler": [
+        "egitim_yili",
+        "kulup",
+        "mudur",
+        "okul",
+        "sonraki",
+        "tarih",
+        "uye_sayfalari"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-tesekkur-belgesi",
+      "kategori": "kulup",
+      "ad": "Sosyal etkinlik teşekkür belgesi (EK-3)",
+      "kisa": "Teşekkür Belgesi",
+      "donem": "Katkı sağlayan öğretmen, veli, kurum ve kuruluşlara",
+      "gun": "@ders_sonu-5",
+      "brans": null,
+      "dosya": "v4/kulup-tesekkur-belgesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "6dc11816c3e3",
+      "etiketler": [
+        "egitim_yili",
+        "kulup",
+        "mudur",
+        "okul",
+        "tarih"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-09",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Eylül",
+      "kisa": "Eylül",
+      "donem": "Eylül sonu",
+      "gun": "ay-sonu:09",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-09.docx",
+      "tarih": "2026-12-02",
+      "iz": "a4a7201db14d",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_09",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-10",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Ekim",
+      "kisa": "Ekim",
+      "donem": "Ekim sonu",
+      "gun": "ay-sonu:10",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-10.docx",
+      "tarih": "2026-12-02",
+      "iz": "6ab84562ef35",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_10",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-11",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Kasım",
+      "kisa": "Kasım",
+      "donem": "Kasım sonu",
+      "gun": "ay-sonu:11",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-11.docx",
+      "tarih": "2026-12-02",
+      "iz": "30b018241009",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_11",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-12",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Aralık",
+      "kisa": "Aralık",
+      "donem": "Aralık sonu",
+      "gun": "ay-sonu:12",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-12.docx",
+      "tarih": "2026-12-02",
+      "iz": "034e8ef6fb73",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_12",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-01",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Ocak",
+      "kisa": "Ocak",
+      "donem": "Ocak sonu",
+      "gun": "ay-sonu:01",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-01.docx",
+      "tarih": "2026-12-02",
+      "iz": "207ec7a69d08",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_01",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-02",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Şubat",
+      "kisa": "Şubat",
+      "donem": "Şubat sonu",
+      "gun": "ay-sonu:02",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-02.docx",
+      "tarih": "2026-12-02",
+      "iz": "e7cb1cff6798",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_02",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-03",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Mart",
+      "kisa": "Mart",
+      "donem": "Mart sonu",
+      "gun": "ay-sonu:03",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-03.docx",
+      "tarih": "2026-12-02",
+      "iz": "22c73719b19b",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_03",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-04",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Nisan",
+      "kisa": "Nisan",
+      "donem": "Nisan sonu",
+      "gun": "ay-sonu:04",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-04.docx",
+      "tarih": "2026-12-02",
+      "iz": "642d6058c9df",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_04",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-05",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Mayıs",
+      "kisa": "Mayıs",
+      "donem": "Mayıs sonu",
+      "gun": "ay-sonu:05",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-05.docx",
+      "tarih": "2026-12-02",
+      "iz": "1daebfaa56eb",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_05",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "kulup-aylik-06",
+      "kategori": "kulup",
+      "grup": "aylik",
+      "ad": "Kulüp aylık çalışma raporu — Haziran",
+      "kisa": "Haziran",
+      "donem": "Haziran sonu",
+      "gun": "ay-sonu:06",
+      "brans": null,
+      "dosya": "v4/kulup-aylik-06.docx",
+      "tarih": "2026-12-02",
+      "iz": "abed09d84521",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "kulup",
+        "kulup_ay_06",
+        "kulup_baskani",
+        "kulup_danisman",
+        "mudur",
+        "okul",
+        "tarih",
+        "uye_sayisi",
+        "uyeler"
+      ],
+      "ister": [
+        "kulup"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "veli-1-donem",
+      "gun": "10-09",
+      "kategori": "sinif",
+      "ad": "Veli toplantısı tutanağı — 1. dönem",
+      "donem": "Birinci dönem",
+      "brans": null,
+      "dosya": "v4/veli-1-donem.docx",
+      "tarih": "2026-12-02",
+      "iz": "bef266b6051d",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "ogrenci_sayisi",
+        "ogrenciler",
+        "okul",
+        "sinif",
+        "tarih",
+        "toplanti_saati"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "veli-2-donem",
+      "gun": "02-19",
+      "kategori": "sinif",
+      "ad": "Veli toplantısı tutanağı — 2. dönem",
+      "donem": "İkinci dönem",
+      "brans": null,
+      "dosya": "v4/veli-2-donem.docx",
+      "tarih": "2026-12-02",
+      "iz": "988acde51373",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "ogrenci_sayisi",
+        "ogrenciler",
+        "okul",
+        "sinif",
+        "tarih",
+        "toplanti_saati"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "rehberlik-yillik-plan",
+      "gun": "10-02",
+      "kategori": "sinif",
+      "ad": "Sınıf rehberlik yıllık çalışma planı",
+      "donem": "Eğitim-öğretim yılı",
+      "brans": null,
+      "dosya": "v4/rehberlik-yillik-plan.docx",
+      "tarih": "2026-12-02",
+      "iz": "a080bc490487",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "sinif-ogrenci-listesi",
+      "kategori": "sinif",
+      "ad": "Sınıf öğrenci listesi",
+      "donem": "Dönem başı",
+      "gun": [
+        "09-18",
+        "02-12"
+      ],
+      "brans": null,
+      "dosya": "v4/sinif-ogrenci-listesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "9edf2b2b23df",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "ogrenci_sayisi",
+        "ogrenciler",
+        "okul",
+        "sinif"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "oturma-plani",
+      "kategori": "sinif",
+      "ad": "Sınıf oturma planı",
+      "donem": "Dönem başı",
+      "gun": [
+        "09-18",
+        "02-12"
+      ],
+      "brans": null,
+      "dosya": "v4/oturma-plani.docx",
+      "tarih": "2026-12-02",
+      "iz": "4717befd9a50",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "nobet-listesi",
+      "kategori": "sinif",
+      "ad": "Sınıf nöbet listesi",
+      "donem": "Her ay",
+      "gun": "ay-basi",
+      "brans": null,
+      "dosya": "v4/nobet-listesi.docx",
+      "tarih": "2026-12-02",
+      "iz": "acc5ea855f46",
+      "etiketler": [
+        "danisman",
+        "donem",
+        "egitim_yili",
+        "ilce",
+        "ogrenciler",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "veli-gorusme",
+      "kategori": "sinif",
+      "ad": "Veli görüşme tutanağı",
+      "donem": "Görüşme sonrası",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/veli-gorusme.docx",
+      "tarih": "2026-12-02",
+      "iz": "28119a888f2f",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur_yrd",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "ev-ziyareti",
+      "kategori": "sinif",
+      "ad": "Ev ziyareti formu",
+      "donem": "Ziyaret sonrası",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/ev-ziyareti.docx",
+      "tarih": "2026-12-02",
+      "iz": "4bb8dcd75bfe",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "okul",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "ogrenci-tanima",
+      "kategori": "sinif",
+      "ad": "Öğrenci tanıma formu",
+      "donem": "Dönem başı",
+      "gun": "09-25",
+      "brans": null,
+      "dosya": "v4/ogrenci-tanima.docx",
+      "tarih": "2026-12-02",
+      "iz": "2d48e1eaae2f",
+      "etiketler": [
+        "egitim_yili",
+        "ilce",
+        "ogrenci_sayfalari",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "ders-kesim",
+      "kategori": "sinif",
+      "ad": "Ders kesim raporu",
+      "donem": "Yıl sonu",
+      "gun": "@ders_sonu-5",
+      "brans": null,
+      "dosya": "v4/ders-kesim.docx",
+      "tarih": "2026-12-02",
+      "iz": "9ab069ed1405",
+      "etiketler": [
+        "brans",
+        "egitim_yili",
+        "hafta_no",
+        "hafta_unite",
+        "haftalik_saat",
+        "ilce",
+        "mudur_yrd",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "veli-izin",
+      "kategori": "sinif",
+      "ad": "Veli izin formu",
+      "donem": "Etkinlik / gezi öncesi",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/veli-izin.docx",
+      "tarih": "2026-12-02",
+      "iz": "4da4ea5c99d2",
+      "etiketler": [
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur_yrd",
+        "ogrenci_sayfalari",
+        "okul",
+        "sinif"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "rehberlik-donem-raporu",
+      "kategori": "sinif",
+      "ad": "Sınıf rehberlik dönem raporu",
+      "donem": "Dönem sonu",
+      "gun": [
+        "@donem1_sonu",
+        "@ders_sonu"
+      ],
+      "brans": null,
+      "dosya": "v4/rehberlik-donem-raporu.docx",
+      "tarih": "2026-12-02",
+      "iz": "bfbfdb1488bd",
+      "etiketler": [
+        "danisman",
+        "donem",
+        "egitim_yili",
+        "ilce",
+        "mudur_yrd",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "bep-birim-tutanak",
+      "kategori": "bep",
+      "ad": "BEP geliştirme birimi toplantı tutanağı",
+      "kisa": "BEP Geliştirme Birimi Toplantı Tutanağı",
+      "donem": "Eylül · BEP hazırlanmadan önce",
+      "gun": "09-25",
+      "brans": null,
+      "dosya": "v4/bep-birim-tutanak.docx",
+      "tarih": "2026-12-02",
+      "iz": "53f7836a53b6",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "mudur_yrd",
+        "ogrenci_ad",
+        "ogrenci_no",
+        "ogretmen",
+        "okul",
+        "rehber_ogretmen",
+        "sinif",
+        "tarih",
+        "toplanti_saati"
+      ],
+      "ister": [
+        "ogrenci",
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "bep-performans",
+      "kategori": "bep",
+      "ad": "BEP eğitsel performans belirleme formu",
+      "kisa": "Eğitsel Performans Belirleme Formu",
+      "donem": "BEP’ten önce · kaba değerlendirme",
+      "gun": "09-30",
+      "brans": null,
+      "dosya": "v4/bep-performans.docx",
+      "tarih": "2026-12-02",
+      "iz": "24f7541fe4dc",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "ogrenci_ad",
+        "ogrenci_no",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih",
+        "uniteler"
+      ],
+      "ister": [
+        "ogrenci",
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "bep-formu",
+      "kategori": "bep",
+      "ad": "Bireyselleştirilmiş eğitim programı (BEP)",
+      "kisa": "BEP Formu (ders planı)",
+      "donem": "Ekim başı · yıl boyunca uygulanır",
+      "gun": "10-09",
+      "brans": null,
+      "dosya": "v4/bep-formu.docx",
+      "tarih": "2026-12-02",
+      "iz": "7baf6e5d81e7",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "mudur_yrd",
+        "ogrenci_ad",
+        "ogrenci_no",
+        "ogretmen",
+        "okul",
+        "rehber_ogretmen",
+        "sinif",
+        "tarih",
+        "uniteler"
+      ],
+      "ister": [
+        "ogrenci",
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "bep-veli-bilgilendirme",
+      "kategori": "bep",
+      "ad": "BEP veli bilgilendirme ve görüş formu",
+      "kisa": "Veli Bilgilendirme ve Görüş Formu",
+      "donem": "BEP hazırlanınca",
+      "gun": "10-09",
+      "brans": null,
+      "dosya": "v4/bep-veli-bilgilendirme.docx",
+      "tarih": "2026-12-02",
+      "iz": "9dc15ca1c59f",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "ilce",
+        "ogrenci_ad",
+        "ogrenci_no",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "ogrenci",
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "bep-sinav-uyarlama",
+      "kategori": "bep",
+      "ad": "BEP sınav uyarlama formu",
+      "kisa": "Sınav Uyarlama Formu",
+      "donem": "Her yazılı sınavdan önce",
+      "gun": null,
+      "brans": null,
+      "dosya": "v4/bep-sinav-uyarlama.docx",
+      "tarih": "2026-12-02",
+      "iz": "42c03a648f99",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "donem",
+        "egitim_yili",
+        "ilce",
+        "mudur_yrd",
+        "ogrenci_ad",
+        "ogrenci_no",
+        "ogretmen",
+        "okul",
+        "sinif",
+        "tarih"
+      ],
+      "ister": [
+        "ogrenci",
+        "sinif"
+      ],
+      "surum": 4
+    },
+    {
+      "id": "bep-donem-degerlendirme",
+      "kategori": "bep",
+      "ad": "BEP dönem sonu değerlendirme raporu",
+      "kisa": "Dönem Sonu Değerlendirme Raporu",
+      "donem": "Her dönemin son haftası",
+      "gun": [
+        "@donem1_sonu-5",
+        "@ders_sonu-5"
+      ],
+      "brans": null,
+      "dosya": "v4/bep-donem-degerlendirme.docx",
+      "tarih": "2026-12-02",
+      "iz": "aef4c1467b67",
+      "etiketler": [
+        "brans",
+        "danisman",
+        "donem",
+        "egitim_yili",
+        "ilce",
+        "mudur",
+        "mudur_yrd",
+        "ogrenci_ad",
+        "ogrenci_no",
+        "ogretmen",
+        "okul",
+        "rehber_ogretmen",
+        "sinif",
+        "tarih",
+        "uniteler"
+      ],
+      "ister": [
+        "ogrenci",
+        "sinif"
+      ],
+      "surum": 4
+    }
+  ]
+}
