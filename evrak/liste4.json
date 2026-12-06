@@ -1,6 +1,6 @@
 {
   "surum": 4,
-  "guncelleme": "2026-12-02",
+  "guncelleme": "2026-12-06",
   "evraklar": [
     {
       "id": "egitim-takvimi",
@@ -32,19 +32,21 @@
       "donem": "Eylül · eğitim-öğretim yılı başı",
       "brans": null,
       "dosya": "v4/zumre-yil-basi.docx",
-      "tarih": "2026-12-02",
-      "iz": "b3f03b60070e",
+      "tarih": "2026-12-06",
+      "iz": "76007aa71571",
       "etiketler": [
         "brans",
         "egitim_yili",
         "ilce",
         "mudur",
+        "ogretmen",
         "okul",
         "tarih",
         "toplanti_saati",
         "zumre",
         "zumre_baskani",
-        "zumre_baskani_unvan"
+        "zumre_baskani_unvan",
+        "zumre_tek"
       ],
       "ister": [],
       "surum": 4
@@ -57,19 +59,21 @@
       "donem": "Şubat · ikinci dönem başı",
       "brans": null,
       "dosya": "v4/zumre-2-donem-basi.docx",
-      "tarih": "2026-12-02",
-      "iz": "cccfd610a851",
+      "tarih": "2026-12-06",
+      "iz": "8a3f830f1e55",
       "etiketler": [
         "brans",
         "egitim_yili",
         "ilce",
         "mudur",
+        "ogretmen",
         "okul",
         "tarih",
         "toplanti_saati",
         "zumre",
         "zumre_baskani",
-        "zumre_baskani_unvan"
+        "zumre_baskani_unvan",
+        "zumre_tek"
       ],
       "ister": [],
       "surum": 4
@@ -82,19 +86,21 @@
       "donem": "Haziran · eğitim-öğretim yılı sonu",
       "brans": null,
       "dosya": "v4/zumre-yil-sonu.docx",
-      "tarih": "2026-12-02",
-      "iz": "62a6bbf5baf1",
+      "tarih": "2026-12-06",
+      "iz": "1b198eae1cb8",
       "etiketler": [
         "brans",
         "egitim_yili",
         "ilce",
         "mudur",
+        "ogretmen",
         "okul",
         "tarih",
         "toplanti_saati",
         "zumre",
         "zumre_baskani",
-        "zumre_baskani_unvan"
+        "zumre_baskani_unvan",
+        "zumre_tek"
       ],
       "ister": [],
       "surum": 4
@@ -261,13 +267,12 @@
       "gun": null,
       "brans": null,
       "dosya": "v4/sinav-kagidi-teslim.docx",
-      "tarih": "2026-12-02",
-      "iz": "f8628f1e0ff6",
+      "tarih": "2026-12-06",
+      "iz": "e8a2c2ec5f6c",
       "etiketler": [
         "brans",
         "egitim_yili",
         "ilce",
-        "mudur_yrd",
         "ogretmen",
         "okul",
         "sinif",
@@ -511,8 +516,8 @@
       "gun": "10-02",
       "brans": null,
       "dosya": "v4/kulup-yillik-plan.docx",
-      "tarih": "2026-12-02",
-      "iz": "eb217c8004f4",
+      "tarih": "2026-12-06",
+      "iz": "d5bf0483e0ad",
       "etiketler": [
         "egitim_yili",
         "ilce",
@@ -523,7 +528,6 @@
         "kulup_danismanlar",
         "kulup_plan",
         "mudur",
-        "mudur_yrd",
         "okul",
         "tarih"
       ],
@@ -1516,8 +1520,8 @@
       "gun": "09-25",
       "brans": null,
       "dosya": "v4/bep-birim-tutanak.docx",
-      "tarih": "2026-12-02",
-      "iz": "66d344c82637",
+      "tarih": "2026-12-06",
+      "iz": "cdf466f9f9dd",
       "etiketler": [
         "brans",
         "danisman",
@@ -1578,8 +1582,8 @@
       "gun": "10-09",
       "brans": null,
       "dosya": "v4/bep-formu.docx",
-      "tarih": "2026-12-02",
-      "iz": "dccc43873e3b",
+      "tarih": "2026-12-06",
+      "iz": "d348bf4171a2",
       "etiketler": [
         "brans",
         "danisman",
@@ -1672,8 +1676,8 @@
       ],
       "brans": null,
       "dosya": "v4/bep-donem-degerlendirme.docx",
-      "tarih": "2026-12-02",
-      "iz": "8fdad46b25b7",
+      "tarih": "2026-12-06",
+      "iz": "b8faa24eca8e",
       "etiketler": [
         "brans",
         "danisman",
